@@ -1,27 +1,46 @@
-# Safety Coordinator App
+# Safety Coordinator — V2.1
 
-A reusable safety-coordination workspace for different projects. The initial design is an interactive dashboard prototype with sample records.
+A reusable laptop workspace for different construction projects, with the approved ELU-inspired blue glass dashboard and blue-helmet school-site background.
 
-## Repository setup
+## Upload to Safety-Co-ordinator
 
-Create a new repository called `safety-coordinator-app` in your GitHub account. Choose Private. Leave the automatic README option off because this pack includes one.
+1. Extract this ZIP.
+2. Upload **all three files** to the root of your **Safety-Co-ordinator** repository: index.html, safety-site-background.webp and README.md.
+3. Commit to main. Keep GitHub Pages on main / (root).
+4. Wait for the Pages deployment to succeed, then refresh the existing website. The footer shows **V2.1**.
 
-Extract the ZIP and upload **both files** (`index.html` and `README.md`) to the repository root, then commit. Keep this as its own project alongside your ELU and HIP repositories.
+This package belongs only in Safety-Co-ordinator. Do not upload it into ELU or HIP. It has not been published by the assistant.
 
-## Run the demo
+## Login
 
-Open `index.html` in Chrome, Edge or another modern browser. It has no external dependencies.
+User ID: **saisarwin**. Use your existing app password. The password is not included in this package. This version needs HTTPS, as provided by GitHub Pages. It locks when refreshed, when you select Lock, or after 15 minutes without interaction.
 
-The main workspace is Safety Coordinator. Project names, project types, areas, contractors, templates and approval roles will be configurable as the project-management module is built. The current sample uses Zone A, Zone B, Zone C and Common Area; it is not tied to a school.
+This is a browser app lock, not server account management. GitHub source files remain public. Project contents are encrypted before saving in the browser. There is no multi-user access control or automatic cloud sync in this Safety version.
 
-## Current features
+## Projects
 
-Safety sidebar, work-area filtering, search, sample record details, draft entry, local photo preview, inspection checklist preview, CSV export and print.
+Use **+ New project** in the sidebar, enter its name and reference, then select the project from **Current project**. Each project has separate registers, notes and attachments. New projects start empty. You can edit project particulars under Project & Contractors.
 
-## Current data behaviour
+The first project contains only the reference provided:
 
-Sample records are labelled. Drafts and checklist changes remain in the current tab only. Refreshing restores the samples. Photos are previewed locally and are not uploaded.
+**MOE/SCD/LA/GOVT/BLDG/2026/OCT/T16**
 
-Production authentication, shared storage, separate project datasets, real authorisation, notifications and approved form layouts are future work. Repository visibility alone does not create an authenticated live website; hosting and access control need a separate setup.
+Its short display name is MOE · T16; no official project name has been invented. The separate Demo workspace contains sample records for trying the design. No submitted RA documents, ELU/HIP residents, photos or statuses were imported.
 
-Submitted RA originals and existing ELU/HIP projects have not been changed.
+## Saving and evidence
+
+Create or edit a record under its module and choose Save record. Photos and PDF, DOCX, XLSX, CSV or TXT attachments up to 10 MB each are supported. Replacing an attachment requires selecting a new file; otherwise the existing attachment is retained.
+
+Saved records stay in this browser profile on this laptop. Browser storage limits apply. Private browsing, clearing site data or losing the browser profile can remove the workspace. **Use Backup regularly** and keep the encrypted file and your password. Restoring a Safety backup requires explicit confirmation and replaces only this Safety workspace. It does not access ELU. A conflicting save from another tab is rejected rather than overwriting its newer data; export a backup and reload the stale tab.
+
+## Scope
+
+This is an initial project workspace, not a certified compliance system. Forms are general registers; use your company's approved templates and site procedures. A typed name or status does not approve work, issue a permit or certify an inspection. CSV export and browser Print / Save as PDF are available. Submitted RA originals were not changed. The generated background is illustrative, not project evidence.
+
+## Checks
+
+JavaScript syntax and isolated functional tests cover correct/incorrect login, project creation and separation, record editing, attachments, encrypted browser storage, refresh persistence, lock/unlock and stale-tab conflict protection. The login design was inspected in the browser; authenticated workflows were tested in an isolated DOM and database, not by signing into your live website.
+
+## Future code updates
+
+Preserve the existing AUTH credential parameters and the safety-coordinator-workspaces-v1 database name. Changing the configured key derivation salt or password requires an explicit data migration; do not reset or delete saved project data during a design update.
