@@ -1,21 +1,21 @@
-# Safety Coordinator — V2.2
+# Safety Coordinator — V2.3
 
-A reusable laptop workspace for different construction projects, with an ELU-style START menu, a compact safety dashboard, light/dark modes and the approved blue-helmet school-site background.
+A reusable laptop workspace for different construction projects, with an ELU-style START menu, a compact royal-blue safety command panel, light/dark app modes and illuminated day/night school-site backgrounds.
 
 ## Upload to Safety-Co-ordinator
 
 1. Extract this ZIP.
-2. Upload **all three files** to the root of your **Safety-Co-ordinator** repository: index.html, safety-site-background.webp and README.md.
+2. Upload **all four files** to the root of your **Safety-Co-ordinator** repository: index.html, safety-site-background.webp, safety-site-night.webp and README.md.
 3. Commit to main. Keep GitHub Pages on main / (root).
-4. Wait for the Pages deployment to succeed, then refresh the existing website. The footer shows **V2.2**.
+4. Wait for the Pages deployment to succeed, then refresh the existing website. The footer shows **V2.3**.
 
 This package belongs only in Safety-Co-ordinator. Do not upload it into ELU or HIP. It has not been published by the assistant.
 
 ## Desktop and themes
 
-Select the round **START** button at the bottom left for all 15 existing safety modules. Module names and order are shared across projects. Use the search in START to find a module. New project and Backup are also in START; the current project selector stays in the top bar. The dashboard shows four priorities (active permits, today’s inspections, actions to follow up and expiry reminders), a short pending-record list and quick actions. Extra banners, progress charts and duplicated widgets were removed.
+Select the round **START** button at the bottom left for all 15 existing safety modules. Module names and order are shared across projects. Use the search in START to find a module. New project and Backup are also in START; the current project selector stays in the top bar. The desktop keeps the site photograph clear, with one compact navy-glass command panel showing four priorities and the first two pending follow-ups. Round dock buttons provide Dashboard, Inspection, Observation, Documents and Toolbox access. All registers remain available in START.
 
-Use the **Dark / Light** button in the top bar to change the theme. The selected mode is remembered on this browser; it does not alter any project record. Printing uses the light layout in either mode.
+Use **Night site / Day site** to change the background lighting. Night is the initial scene in this version. Use **Dark / Light** separately to change the app controls and document windows. Both choices are remembered on this browser and do not alter project records. Printing uses the light layout in either mode. The night scene adds warm corridor/path lighting, cool work floodlights and reflections to the same illustrative site; it is not actual project evidence.
 
 ## Login
 
@@ -45,7 +45,7 @@ This is an initial project workspace, not a certified compliance system. Forms a
 
 ## Checks
 
-JavaScript syntax and isolated functional tests cover START menu navigation/search, all 15 common menu names, the four-card dashboard, light/dark preference persistence, correct/incorrect login, project creation and separation, record editing, attachments, encrypted browser storage, refresh persistence, lock/unlock and stale-tab conflict protection. Light/dark desktop styling and the START menu were inspected in a browser using a sample-only design fixture. Authenticated workflows were tested in an isolated DOM and database, not by signing into your live website.
+JavaScript syntax and isolated functional tests cover START menu navigation/search, all 15 common menu names, the four-card dashboard, independent day/night and light/dark preference persistence, correct/incorrect login, project creation and separation, record editing, attachments, encrypted browser storage, refresh persistence, lock/unlock and stale-tab conflict protection. The night-site desktop, day/night backgrounds and START menu presentation were inspected in a browser using a sample-only design fixture. Authenticated workflows were tested in an isolated DOM and database, not by signing into your live website.
 
 ## Future code updates
 
