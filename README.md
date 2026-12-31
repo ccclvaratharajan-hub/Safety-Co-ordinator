@@ -1,21 +1,21 @@
-# Safety Coordinator — V2.3
+# Safety Coordinator — V2.3.2
 
-A reusable laptop workspace for different construction projects, with an ELU-style START menu, a compact royal-blue safety command panel, light/dark app modes and illuminated day/night school-site backgrounds.
+A reusable laptop workspace for different construction projects, with an ELU-style START menu, a compact royal-blue safety command panel, light/dark app modes and illuminated day/night active-construction backgrounds.
 
 ## Upload to Safety-Co-ordinator
 
 1. Extract this ZIP.
 2. Upload **all four files** to the root of your **Safety-Co-ordinator** repository: index.html, safety-site-background.webp, safety-site-night.webp and README.md.
 3. Commit to main. Keep GitHub Pages on main / (root).
-4. Wait for the Pages deployment to succeed, then refresh the existing website. The footer shows **V2.3**.
+4. Wait for the Pages deployment to succeed, then refresh the existing website. The START panel now has transparent glass styling and closes when you click anywhere outside it.
 
 This package belongs only in Safety-Co-ordinator. Do not upload it into ELU or HIP. It has not been published by the assistant.
 
 ## Desktop and themes
 
-Select the round **START** button at the bottom left for all 15 existing safety modules. Module names and order are shared across projects. Use the search in START to find a module. New project and Backup are also in START; the current project selector stays in the top bar. The desktop keeps the site photograph clear, with one compact navy-glass command panel showing four priorities and the first two pending follow-ups. Round dock buttons provide Dashboard, Inspection, Observation, Documents and Toolbox access. All registers remain available in START.
+Select the round **START** button at the bottom left for all 15 existing safety modules. Module names and order are shared across projects. Use the search in START to find a module. New project and Backup are also in START; the current project selector stays in the top bar. The START panel uses a narrow transparent glass surface. Clicking outside it or pressing Escape closes it; the dashboard stays sharp and undimmed. The persistent saved/version badge has been removed from view. The desktop keeps the site photograph clear, with one compact navy-glass command panel showing four priorities and the first two pending follow-ups. Round dock buttons provide Dashboard, Inspection, Observation, Documents and Toolbox access. All registers remain available in START.
 
-Use **Night site / Day site** to change the background lighting. Night is the initial scene in this version. Use **Dark / Light** separately to change the app controls and document windows. Both choices are remembered on this browser and do not alter project records. Printing uses the light layout in either mode. The night scene adds warm corridor/path lighting, cool work floodlights and reflections to the same illustrative site; it is not actual project evidence.
+Use **Night site / Day site** to change the background lighting. Night is the initial scene in this version. Use **Dark / Light** separately to change the app controls and document windows. Both choices are remembered on this browser and do not alter project records. Printing uses the light layout in either mode. Both backgrounds show the same illustrative site under active construction, with the blue-helmet coordinator near the centre, exposed concrete, scaffolding, formwork and materials visible to the left. The command panel sits at the right edge so it does not hide the main construction details. Night mode has work floodlights and reflections. These generated images are not actual project evidence.
 
 ## Login
 
