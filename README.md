@@ -1,15 +1,21 @@
-# Safety Coordinator — V2.1
+# Safety Coordinator — V2.2
 
-A reusable laptop workspace for different construction projects, with the approved ELU-inspired blue glass dashboard and blue-helmet school-site background.
+A reusable laptop workspace for different construction projects, with an ELU-style START menu, a compact safety dashboard, light/dark modes and the approved blue-helmet school-site background.
 
 ## Upload to Safety-Co-ordinator
 
 1. Extract this ZIP.
 2. Upload **all three files** to the root of your **Safety-Co-ordinator** repository: index.html, safety-site-background.webp and README.md.
 3. Commit to main. Keep GitHub Pages on main / (root).
-4. Wait for the Pages deployment to succeed, then refresh the existing website. The footer shows **V2.1**.
+4. Wait for the Pages deployment to succeed, then refresh the existing website. The footer shows **V2.2**.
 
 This package belongs only in Safety-Co-ordinator. Do not upload it into ELU or HIP. It has not been published by the assistant.
+
+## Desktop and themes
+
+Select the round **START** button at the bottom left for all 15 existing safety modules. Module names and order are shared across projects. Use the search in START to find a module. New project and Backup are also in START; the current project selector stays in the top bar. The dashboard shows four priorities (active permits, today’s inspections, actions to follow up and expiry reminders), a short pending-record list and quick actions. Extra banners, progress charts and duplicated widgets were removed.
+
+Use the **Dark / Light** button in the top bar to change the theme. The selected mode is remembered on this browser; it does not alter any project record. Printing uses the light layout in either mode.
 
 ## Login
 
@@ -19,7 +25,7 @@ This is a browser app lock, not server account management. GitHub source files r
 
 ## Projects
 
-Use **+ New project** in the sidebar, enter its name and reference, then select the project from **Current project**. Each project has separate registers, notes and attachments. New projects start empty. You can edit project particulars under Project & Contractors.
+Use **START → New project**, enter its name and reference, then select the project from **Project** in the top bar. Each project has separate registers, notes and attachments. New projects start empty. You can edit project particulars under Project & Contractors.
 
 The first project contains only the reference provided:
 
@@ -39,7 +45,7 @@ This is an initial project workspace, not a certified compliance system. Forms a
 
 ## Checks
 
-JavaScript syntax and isolated functional tests cover correct/incorrect login, project creation and separation, record editing, attachments, encrypted browser storage, refresh persistence, lock/unlock and stale-tab conflict protection. The login design was inspected in the browser; authenticated workflows were tested in an isolated DOM and database, not by signing into your live website.
+JavaScript syntax and isolated functional tests cover START menu navigation/search, all 15 common menu names, the four-card dashboard, light/dark preference persistence, correct/incorrect login, project creation and separation, record editing, attachments, encrypted browser storage, refresh persistence, lock/unlock and stale-tab conflict protection. Light/dark desktop styling and the START menu were inspected in a browser using a sample-only design fixture. Authenticated workflows were tested in an isolated DOM and database, not by signing into your live website.
 
 ## Future code updates
 
