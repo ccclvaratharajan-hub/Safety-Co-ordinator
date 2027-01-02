@@ -1,52 +1,52 @@
-# Safety Coordinator — V2.3.2
+# Safety Coordinator V2.4 — Forms and print
 
-A reusable laptop workspace for different construction projects, with an ELU-style START menu, a compact royal-blue safety command panel, light/dark app modes and illuminated day/night active-construction backgrounds.
+## Install the update
 
-## Upload to Safety-Co-ordinator
+1. In the existing app, use START → Backup to download your encrypted backup.
+2. Extract the ZIP. Upload **all extracted files and the complete assets folder** to the root of `Safety-Co-ordinator`, alongside the existing index.html. Do not upload the ZIP itself. README.md can be uploaded too.
+3. Commit the upload. Keep the existing GitHub Pages setting. Open the same app URL and press Ctrl+Shift+R once after deployment.
+4. Use the existing login. This update retains the existing credential parameters and browser database; it does not reset projects or ELU data.
 
-1. Extract this ZIP.
-2. Upload **all four files** to the root of your **Safety-Co-ordinator** repository: index.html, safety-site-background.webp, safety-site-night.webp and README.md.
-3. Commit to main. Keep GitHub Pages on main / (root).
-4. Wait for the Pages deployment to succeed, then refresh the existing website. The START panel now has transparent glass styling and closes when you click anywhere outside it.
+The package has 15 root files and one assets folder containing 10 files. Every encrypted document pack is below 6 MB. Keep all 11 `.enc` files; the index alone does not contain the documents.
 
-This package belongs only in Safety-Co-ordinator. Do not upload it into ELU or HIP. It has not been published by the assistant.
+## Where the documents are
 
-## Desktop and themes
+| App section | Supplied material |
+| --- | --- |
+| RA, SWP & Methods | All 141 RA Word originals, same-layout printable PDFs, blank/typed copies, the 141-item master register, and the earlier 104-item / 277-page register clearly identified separately |
+| Workers & Training | Heat Stress Management Training; Work at Height Worker Training; full Safety Induction Course pack |
+| WAH & Temporary Works | Scaffold Erector; Scaffold Supervisor; Work at Height Assessor appointments; relevant training cross-links |
+| Health & Environment | Heat Stress Management Training cross-link |
+| Toolbox & Meetings | Safety Induction Course cross-link |
+| Reports & Audits | This selected project’s saved typed forms and uploads, plus the supplied source/template list |
 
-Select the round **START** button at the bottom left for all 15 existing safety modules. Module names and order are shared across projects. Use the search in START to find a module. New project and Backup are also in START; the current project selector stays in the top bar. The START panel uses a narrow transparent glass surface. Clicking outside it or pressing Escape closes it; the dashboard stays sharp and undimmed. The persistent saved/version badge has been removed from view. The desktop keeps the site photograph clear, with one compact navy-glass command panel showing four priorities and the first two pending follow-ups. Round dock buttons provide Dashboard, Inspection, Observation, Documents and Toolbox access. All registers remain available in START.
+There are 149 source documents: 141 RA files, six training/appointment/induction forms and two registers. There are 147 blank/typed templates. Source originals are retained byte for byte; originals are available in the existing MOE · T16 workspace. New projects use the common blank templates and keep their own saved data.
 
-Use **Night site / Day site** to change the background lighting. Night is the initial scene in this version. Use **Dark / Light** separately to change the app controls and document windows. Both choices are remembered on this browser and do not alter project records. Printing uses the light layout in either mode. Both backgrounds show the same illustrative site under active construction, with the blue-helmet coordinator near the centre, exposed concrete, scaffolding, formwork and materials visible to the left. The command panel sits at the right edge so it does not hide the main construction details. Night mode has work floodlights and reflections. These generated images are not actual project evidence.
+## Handwriting or typing in the same form
 
-## Login
+- **Blank copy → Print blank:** print the form and complete it by hand. It retains headings, table lines, training material and RA hazards/control measures. Only variable particulars are cleared. Source approval/signature images are removed from blank RA particulars.
+- **Type & print:** click a blank field and type. Existing mapped fields highlight on hover. You can also click another empty area to create a text box, resize it, change text size or use Bold. “Remove text” removes the selected typed box.
+- **Save draft:** keeps the typed copy inside the selected project. Open it again from that module’s register, or Reports & Audits → Open / Print → Open typed form.
+- **Print / PDF:** opens the complete printable PDF. Use the PDF viewer’s Print button or Ctrl+P to print, or download the PDF. All original page sizes, orientation and page counts are retained. A small company-logo band is reserved above the content, so print content is slightly scaled to fit.
+- Repeated RA header fields entered through the mapped fields are copied to the corresponding repeated headings in that RA.
+- Blank printing does not erase the saved typed draft. Original files and templates stay separate from drafts.
 
-User ID: **saisarwin**. Use your existing app password. The password is not included in this package. This version needs HTTPS, as provided by GitHub Pages. It locks when refreshed, when you select Lock, or after 15 minutes without interaction.
+The PDF text entry currently uses English/Latin text. Enlarge a text box when a long value does not fit. A typed name is a working entry and does not create an authorised signature or approval.
 
-This is a browser app lock, not server account management. GitHub source files remain public. Project contents are encrypted before saving in the browser. There is no multi-user access control or automatic cloud sync in this Safety version.
+## Uploads and reports
 
-## Projects
+Use the relevant module → New draft → choose a file → Save record. Open the record for **Print record**, **View / Print attachment** and original download.
 
-Use **START → New project**, enter its name and reference, then select the project from **Project** in the top bar. Each project has separate registers, notes and attachments. New projects start empty. You can edit project particulars under Project & Contractors.
+- PDF: logo on every print page; Type on PDF can add text to an uploaded blank PDF and save it with the project. Existing content in an uploaded PDF is retained: upload a blank source if you need a handwriting template.
+- Word DOCX: browser preview with original download; you can type in the preview and print that session’s copy. Save the resulting PDF to keep it. Complex Word layout can reflow in browser printing; upload a PDF when exact future-upload pagination is essential. The supplied documents already have pre-rendered PDFs.
+- JPG, PNG, WEBP: printable with company logo.
+- TXT / CSV: readable text print.
+- XLSX: basic sheet-data preview and print; original Excel download is retained. Complex workbook formatting, formulas and Excel date styles are not reproduced in this data preview.
 
-The first project contains only the reference provided:
+All generated PDF prints include the supplied Shin Khai logo on every page. Register/report HTML prints include the company header. In browser HTML printing, disable browser headers and footers if you do not want the URL/date printed.
 
-**MOE/SCD/LA/GOVT/BLDG/2026/OCT/T16**
+## Storage
 
-Its short display name is MOE · T16; no official project name has been invented. The separate Demo workspace contains sample records for trying the design. No submitted RA documents, ELU/HIP residents, photos or statuses were imported.
+Project records, attachments and saved typed fields remain encrypted in this browser’s IndexedDB. There is no cloud sync. Use START → Backup regularly. Keep the app password and this update’s document packs with your backup. The source document packs are encrypted for the existing app login; private originals are not included as readable Word/PDF files in the public GitHub upload.
 
-## Saving and evidence
-
-Create or edit a record under its module and choose Save record. Photos and PDF, DOCX, XLSX, CSV or TXT attachments up to 10 MB each are supported. Replacing an attachment requires selecting a new file; otherwise the existing attachment is retained.
-
-Saved records stay in this browser profile on this laptop. Browser storage limits apply. Private browsing, clearing site data or losing the browser profile can remove the workspace. **Use Backup regularly** and keep the encrypted file and your password. Restoring a Safety backup requires explicit confirmation and replaces only this Safety workspace. It does not access ELU. A conflicting save from another tab is rejected rather than overwriting its newer data; export a backup and reload the stale tab.
-
-## Scope
-
-This is an initial project workspace, not a certified compliance system. Forms are general registers; use your company's approved templates and site procedures. A typed name or status does not approve work, issue a permit or certify an inspection. CSV export and browser Print / Save as PDF are available. Submitted RA originals were not changed. The generated background is illustrative, not project evidence.
-
-## Checks
-
-JavaScript syntax and isolated functional tests cover START menu navigation/search, all 15 common menu names, the four-card dashboard, independent day/night and light/dark preference persistence, correct/incorrect login, project creation and separation, record editing, attachments, encrypted browser storage, refresh persistence, lock/unlock and stale-tab conflict protection. The night-site desktop, day/night backgrounds and START menu presentation were inspected in a browser using a sample-only design fixture. Authenticated workflows were tested in an isolated DOM and database, not by signing into your live website.
-
-## Future code updates
-
-Preserve the existing AUTH credential parameters and the safety-coordinator-workspaces-v1 database name. Changing the configured key derivation salt or password requires an explicit data migration; do not reset or delete saved project data during a design update.
+No source RA safety content has been rewritten or newly approved by this update. Review notes from the earlier submitted-RA review remain separate.
